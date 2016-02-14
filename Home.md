@@ -7,8 +7,8 @@ http://battleofthequants.com/wp-content/uploads/2013/03/2010-10-15_JOCS_Twitter_
 
 如何入门爬虫：
 
-http://www.zhihu.com/question/20899988
-http://www.zhihu.com/question/27621722
+### http://www.zhihu.com/question/20899988
+### http://www.zhihu.com/question/27621722
 
 爬虫官方文档：
 
