@@ -1,22 +1,18 @@
 Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 
-本文主要思路来源的文章：
+## 本文主要思路来源的文章：
+### http://battleofthequants.com/wp-content/uploads/2013/03/2010-10-15_JOCS_Twitter_Mood.pdf
 
-http://battleofthequants.com/wp-content/uploads/2013/03/2010-10-15_JOCS_Twitter_Mood.pdf
 
-
-如何入门爬虫：
-
+## 如何入门爬虫：
 ### http://www.zhihu.com/question/20899988
 ### http://www.zhihu.com/question/27621722
 
-爬虫官方文档：
+## 爬虫官方文档：
+### http://www-rohan.sdsu.edu/~gawron/python_for_ss/course_core/book_draft/web/web_intro.html
 
-http://www-rohan.sdsu.edu/~gawron/python_for_ss/course_core/book_draft/web/web_intro.html
 
-
-可以作为新闻数据源的部分：
-
-http://finance.yahoo.com/q/p?s=NEWS+Press+Releases
-http://www.reuters.com/news/archive/banks?date=05132014
-http://simplyanant.blogspot.in/2015/03/historical-finance-news-feed.html
+## 可以作为新闻数据源的部分：
+### http://finance.yahoo.com/q/p?s=NEWS+Press+Releases
+### http://www.reuters.com/news/archive/banks?date=05132014
+### http://simplyanant.blogspot.in/2015/03/historical-finance-news-feed.html
