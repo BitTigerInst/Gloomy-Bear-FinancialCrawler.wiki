@@ -7,6 +7,7 @@ Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 ## 如何入门爬虫：
 ### http://www.zhihu.com/question/20899988
 ### http://www.zhihu.com/question/27621722
+### 分布式 http://blog.csdn.net/yiliumu/article/details/21335245
 
 ## 爬虫官方文档：
 ### http://www-rohan.sdsu.edu/~gawron/python_for_ss/course_core/book_draft/web/web_intro.html
