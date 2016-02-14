@@ -5,6 +5,13 @@ Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 http://battleofthequants.com/wp-content/uploads/2013/03/2010-10-15_JOCS_Twitter_Mood.pdf
 
 
+如何入门爬虫：
+http://www.zhihu.com/question/20899988
+
+爬虫官方文档：
+http://www-rohan.sdsu.edu/~gawron/python_for_ss/course_core/book_draft/web/web_intro.html
+
+
 可以作为新闻数据源的部分：
 
 http://finance.yahoo.com/q/p?s=NEWS+Press+Releases
