@@ -15,6 +15,7 @@ Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 
 ## 爬虫官方文档：
 ### http://www-rohan.sdsu.edu/~gawron/python_for_ss/course_core/book_draft/web/web_intro.html
+### http://scrapy-chs.readthedocs.org/zh_CN/0.24/intro/overview.html
 
 
 ## 可以作为新闻数据源的部分：
