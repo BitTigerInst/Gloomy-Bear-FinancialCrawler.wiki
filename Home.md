@@ -3,6 +3,7 @@ Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 ## git 入门
 ### http://www.infoq.com/cn/git-adventures
 ### https://github.com/oldratlee/translations/blob/master/git-workflows-and-tutorials/README.md
+### https://git-scm.com/book/zh/v1/Git-%E5%9F%BA%E7%A1%80-%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93%E7%9A%84%E4%BD%BF%E7%94%A8
 
 ## vim 常用命令
 ### http://pizn.github.io/2012/03/03/vim-commonly-used-command.html
