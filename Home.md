@@ -4,6 +4,9 @@ Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 ### http://www.infoq.com/cn/git-adventures
 ### https://github.com/oldratlee/translations/blob/master/git-workflows-and-tutorials/README.md
 
+## vim 常用命令
+### http://pizn.github.io/2012/03/03/vim-commonly-used-command.html
+
 ## 本文主要思路来源的文章：
 ### http://battleofthequants.com/wp-content/uploads/2013/03/2010-10-15_JOCS_Twitter_Mood.pdf
 
