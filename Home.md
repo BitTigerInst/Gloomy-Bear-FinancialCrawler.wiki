@@ -1,5 +1,8 @@
 Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 
+## git 入门
+###　http://www.infoq.com/cn/git-adventures
+
 ## 本文主要思路来源的文章：
 ### http://battleofthequants.com/wp-content/uploads/2013/03/2010-10-15_JOCS_Twitter_Mood.pdf
 
