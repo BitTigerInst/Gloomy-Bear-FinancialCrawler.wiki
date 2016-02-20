@@ -26,3 +26,4 @@ Welcome to the Gloomy-Bear-FinancialCrawler wiki!
 ### http://finance.yahoo.com/q/p?s=NEWS+Press+Releases
 ### http://www.reuters.com/news/archive/banks?date=05132014
 ### http://simplyanant.blogspot.in/2015/03/historical-finance-news-feed.html
+### http://blogs.reuters.com/breakingviews/page/250/
